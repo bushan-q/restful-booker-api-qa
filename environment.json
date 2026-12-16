@@ -1,0 +1,36 @@
+{
+  "name": "Restful Booker",
+  "values": [
+    {
+      "key": "base_url",
+      "value": "https://restful-booker.herokuapp.com",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "booking_id",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "token",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "checkin",
+      "value": "2027-01-10",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "checkout",
+      "value": "2027-01-15",
+      "type": "default",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment"
+}
