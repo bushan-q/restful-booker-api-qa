@@ -17,7 +17,11 @@ A manual and automated API testing practice project for [Restful Booker](https:/
 
 - 10 requests, 46 passing checks, zero failed checks or execution errors in the captured run.
 - Added persistence checks via GET, environment-based request chaining, invalid-token authorization testing, and deletion verification.
-- [Execution report and final scenario order](e2e-run-2026-12-28.md). The updated exercise is documented separately; the earlier collection export below remains unchanged.
+- [Execution report and final scenario order](e2e-run-2026-12-28.md). 
+- [December 28 Postman collection — 10 requests, 46 assertions](e2e-collection-2026-12-28.json)
+- [E2E environment template](e2e-environment.json)
+
+To run this E2E suite, import these two JSON files, select **Restful Booker E2E**, and run the entire new collection in its saved order for one iteration. The token and booking ID are populated at runtime. Expect 46 passing assertions; the negative PATCH and final GET intentionally return 403 and 404. The earlier collection export below remains unchanged.
 
 ## Documents
 
@@ -28,7 +32,7 @@ A manual and automated API testing practice project for [Restful Booker](https:/
 - [Postman collection](collection.json)
 - [Environment template](environment.json)
 
-## Run the automated suite
+## Run the original December 15–16 suite
 
 1. Import collection.json and environment.json into Postman.
 2. Select the Restful Booker environment. Confirm the base URL and dates.
@@ -37,7 +41,7 @@ A manual and automated API testing practice project for [Restful Booker](https:/
 
 Do not run the entire collection: manual investigations include intentionally invalid requests and can create records. For the manual invalid-token test, create your own booking first and verify the Cookie header and absence of valid authentication. Remove your own test records when possible.
 
-## Notes
+## Notes on the original December 15–16 suite
 
 The exported collection and environment were cleaned for publication: restored missing GET URLs, parameterized PUT dates, corrected the invalid-token header, split price scenarios, arranged the CRUD sequence, and removed export metadata. Temporary token and booking ID values are blank. The admin credentials in the authentication request are public demo credentials, not personal secrets.
 
