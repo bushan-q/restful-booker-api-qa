@@ -13,6 +13,12 @@ A manual and automated API testing practice project for [Restful Booker](https:/
 - 8-request automated CRUD workflow with 21 assertions. Original run: 20 passed, 1 failed (response time 2005 ms against a training threshold of 2000 ms). Rerun: 21 passed, reported by tester.
 - 2 detailed potential validation defects; additional price/date observations.
 
+## December 28 — End-to-End Booking Lifecycle
+
+- 10 requests, 46 passing checks, zero failed checks or execution errors in the captured run.
+- Added persistence checks via GET, environment-based request chaining, invalid-token authorization testing, and deletion verification.
+- [Execution report and final scenario order](e2e-run-2026-12-28.md). The updated exercise is documented separately; the earlier collection export below remains unchanged.
+
 ## Documents
 
 - [Manual checklist and execution results](test-checklist.md)
